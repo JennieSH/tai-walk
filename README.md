@@ -1,5 +1,11 @@
 # 台灣走走 - Tai Walk
 
+> ⚠️ **Deprecated / 已棄用**
+>
+> The PTX API used by this project is no longer supported, so the demo page can no longer load any data and is deprecated.
+>
+> 本專案串接的 PTX API 已不再支援，頁面無法取得資料，目前已棄用。
+
 Taiwan Tourist Attractions website which providing the information of Taiwan attractions, activities and restaurants.
 
 ![Tai Walk ](https://i.imgur.com/Xye6bjM.jpg)

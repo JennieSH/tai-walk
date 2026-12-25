@@ -52,6 +52,7 @@ const Detail = () => {
         id: id
       });
 
+      if (!data?.length) return;
       setDetailData(formatSearchData(data[0]));
     };
     fetchDetailData();
@@ -65,6 +66,7 @@ const Detail = () => {
         city: CityMap[detailData?.City as CityText]
       });
 
+      if (!recommendData) return;
       setRecommendData(recommendData.map(item => formatSearchData(item)));
     };
 

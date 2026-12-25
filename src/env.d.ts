@@ -9,3 +9,9 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv;
 }
+
+// TypeScript 4 的 DOM 型別尚未包含以下方法
+interface HTMLDialogElement {
+  showModal(): void;
+  close(returnValue?: string): void;
+}

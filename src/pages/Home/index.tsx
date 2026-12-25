@@ -84,7 +84,7 @@ const Home = () => {
         </div>
 
         <div className="card-list">
-          {activityData.length &&
+          {activityData.length > 0 &&
             activityData.map(activity => (
               <ActivityCard
                 key={`ac-${activity.id}`}
@@ -105,7 +105,7 @@ const Home = () => {
         </div>
 
         <div className="spot-list">
-          {scenicSpotData.length &&
+          {scenicSpotData.length > 0 &&
             scenicSpotData.map(spot => (
               <Card key={`spot-${spot.id}`} card={spot} category={Category.SCENIC_SPOT} />
             ))}
@@ -122,7 +122,7 @@ const Home = () => {
         </div>
 
         <div className="spot-list">
-          {restaurantData.length &&
+          {restaurantData.length > 0 &&
             restaurantData.map(restaurant => (
               <Card
                 key={`restaurant-${restaurant.id}`}

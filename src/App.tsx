@@ -7,6 +7,7 @@ import Error404 from "@/pages/Error404";
 import Footer from "@/components/Footer";
 import { Category, validCategory } from "@/types/category";
 import Loading from "./components/Loading";
+import NoticeDialog from "@/components/NoticeDialog";
 import { LoadingProvider } from "@/context/loadingContext";
 
 const App = () => {
@@ -15,6 +16,7 @@ const App = () => {
       <LoadingProvider>
         <Header />
         <Loading />
+        <NoticeDialog />
         <Switch>
           <Route exact path="/" component={Home} />
           <Route

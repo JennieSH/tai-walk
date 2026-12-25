@@ -19,7 +19,6 @@ const apiGet = async <T>(url: string, params?: ApiParameter): Promise<T> => {
     .then(res => res.data)
     .catch(err => {
       console.error(err);
-      alert(err);
     });
 
   return response;
